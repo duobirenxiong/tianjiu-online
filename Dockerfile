@@ -22,6 +22,6 @@ COPY server-game.js ./
 COPY --from=build /app/out ./out
 COPY --from=build /app/server-dist ./server-dist
 
-# Koyeb 会注入 PORT，默认 8000
+# 托管平台会注入 PORT，默认 8000
 EXPOSE 8000
 CMD ["node", "server-game.js"]
