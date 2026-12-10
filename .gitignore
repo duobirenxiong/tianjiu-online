@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+android/
+*.apk
+*.log
+tsconfig.tsbuildinfo
+.DS_Store

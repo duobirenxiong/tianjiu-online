@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+android
+*.log
+tsconfig.tsbuildinfo
+e2e-*.js
+test-*.js

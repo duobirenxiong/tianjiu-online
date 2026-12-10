@@ -1,0 +1,12 @@
+{
+  "name": "tianjiu-lan-server",
+  "version": "2.13",
+  "description": "天九 LAN Server - Windows局域网测试版",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
