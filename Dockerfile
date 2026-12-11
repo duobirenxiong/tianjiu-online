@@ -1,1 +1,17 @@
-IyDov5DooYzml7bplZzlg4/vvJrpnZnmgIHpobXpnaIgKG91dC8pIOWSjOinhOWImeW8leaTjiAoc2VydmVyLWRpc3QvKSDlt7Lnu4/mj5DkuqTlnKjku5PlupPph4zvvIwKIyDmiYDku6XplZzlg4/ph4zkuI3pnIDopoEgbnBtIGNpIC8gbmV4dCBidWlsZO+8jOWPqumcgOimgSB3cyDkuIDkuKrkvp3otZbjgIIKRlJPTSBub2RlOjIyLWFscGluZQpXT1JLRElSIC9hcHAKRU5WIE5PREVfRU5WPXByb2R1Y3Rpb24KCiMg5Y+q6KOFIHdz77yM5LiN6K+75LuT5bqT6YeM55qEIHBhY2thZ2UuanNvbu+8jOmBv+WFjeWJjeerr+mUgeaWh+S7tuW9seWTjeacjeWKoeerr+aehOW7ugpSVU4gcHJpbnRmICd7Im5hbWUiOiJ0aWFuaml1LXNlcnZlciIsInByaXZhdGUiOnRydWV9XG4nID4gcGFja2FnZS5qc29uIFwKICYmIG5wbSBpbnN0YWxsIHdzIC0tbm8tYXVkaXQgLS1uby1mdW5kCgpDT1BZIHNlcnZlci1nYW1lLmpzIC4vCkNPUFkgc2VydmVyLWRpc3QgLi9zZXJ2ZXItZGlzdApDT1BZIG91dCAuL291dAoKIyDmiZjnrqHlubPlj7DkvJrms6jlhaUgUE9SVO+8jOm7mOiupCA4MDAwCkVYUE9TRSA4MDAwCkNNRCBbIm5vZGUiLCAic2VydmVyLWdhbWUuanMiXQo=
+# 运行时镜像：静态页面 (out/) 和规则引擎 (server-dist/) 已经提交在仓库里，
+# 所以镜像里不需要 npm ci / next build，只需要 ws 一个依赖。
+FROM node:22-alpine
+WORKDIR /app
+ENV NODE_ENV=production
+
+# 只装 ws，不读仓库里的 package.json，避免前端锁文件影响服务端构建
+RUN printf '{"name":"tianjiu-server","private":true}\n' > package.json \
+ && npm install ws --no-audit --no-fund
+
+COPY server-game.js ./
+COPY server-dist ./server-dist
+COPY out ./out
+
+# 托管平台会注入 PORT，默认 8000
+EXPOSE 8000
+CMD ["node", "server-game.js"]

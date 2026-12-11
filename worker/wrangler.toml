@@ -1,1 +1,24 @@
-bmFtZSA9ICJ0aWFuaml1IgptYWluID0gInNyYy9pbmRleC50cyIKY29tcGF0aWJpbGl0eV9kYXRlID0gIjIwMjYtMTEtMjciCmNvbXBhdGliaWxpdHlfZmxhZ3MgPSBbIm5vZGVqc19jb21wYXQiXQoKIyDpnZnmgIHpobXpnaLvvIhOZXh0LmpzIOWvvOWHuueahCBvdXQvIOebruW9le+8jOW3suaPkOS6pOi/m+S7k+W6k++8iQpbYXNzZXRzXQpkaXJlY3RvcnkgPSAiLi4vb3V0IgpiaW5kaW5nID0gIkFTU0VUUyIKbm90X2ZvdW5kX2hhbmRsaW5nID0gInNpbmdsZS1wYWdlLWFwcGxpY2F0aW9uIgoKIyDoh6rlrprkuYnln5/lkI3vvJp3b3JrZXJzLmRldiDlnKjlm73lhoXooqsgRE5TIOaxoeafk++8jOeUqOiHquW3seeahOWfn+WQjeaJjeaJk+S4jeW8gApbW3JvdXRlc11dCnBhdHRlcm4gPSAidGlhbmppdS5kdW9iaXJlbnhpb25nLmNjLmNkIgpjdXN0b21fZG9tYWluID0gdHJ1ZQoKIyDmiL/pl7TnirbmgIHkuI4gV2ViU29ja2V077yI5L+d6K+B5omA5pyJ5oi/6Ze05Zyo5ZCM5LiA5a6e5L6L77yM54q25oCB5LiN5Lya5YiG6KOC77yJCltbZHVyYWJsZV9vYmplY3RzLmJpbmRpbmdzXV0KbmFtZSA9ICJHQU1FX1NFUlZFUiIKY2xhc3NfbmFtZSA9ICJHYW1lU2VydmVyIgoKW1ttaWdyYXRpb25zXV0KdGFnID0gInYxIgpuZXdfc3FsaXRlX2NsYXNzZXMgPSBbIkdhbWVTZXJ2ZXIiXQo=
+name = "tianjiu"
+main = "src/index.ts"
+compatibility_date = "2026-11-27"
+compatibility_flags = ["nodejs_compat"]
+
+# 静态页面（Next.js 导出的 out/ 目录，已提交进仓库）
+[assets]
+directory = "../out"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+# 自定义域名：workers.dev 在国内被 DNS 污染，用自己的域名才打不开
+[[routes]]
+pattern = "tianjiu.duobirenxiong.cc.cd"
+custom_domain = true
+
+# 房间状态与 WebSocket（保证所有房间在同一实例，状态不会分裂）
+[[durable_objects.bindings]]
+name = "GAME_SERVER"
+class_name = "GameServer"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["GameServer"]

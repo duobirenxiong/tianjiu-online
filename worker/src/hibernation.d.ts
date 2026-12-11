@@ -1,1 +1,23 @@
-LyoqCiAqIER1cmFibGUgT2JqZWN0cyDnmoQgV2ViU29ja2V0IEhpYmVybmF0aW9uIEFQSSDnsbvlnovooaXlhYXjgIIKICoKICogd3JhbmdsZXIg55Sf5oiQ55qEIHdvcmtlci1jb25maWd1cmF0aW9uLmQudHMg6YeM5Y+q5pyJIGFjY2VwdFdlYlNvY2tldC9nZXRXZWJTb2NrZXRz77yMCiAqIOayoeaciSBvbldlYlNvY2tldE1lc3NhZ2UgLyBvbldlYlNvY2tldENsb3NlIC8gb25XZWJTb2NrZXRFcnJvciDov5nkuInkuKogaGFuZGxlcu+8jAogKiDov5nph4zooaXkuIrlo7DmmI7vvIjov5DooYzml7bmmK/lrpjmlrnmlK/mjIHnmoQgQVBJ77yJ44CCCiAqLwoKZGVjbGFyZSBnbG9iYWwgewogIGludGVyZmFjZSBEdXJhYmxlT2JqZWN0U3RhdGUgewogICAgb25XZWJTb2NrZXRNZXNzYWdlKAogICAgICBoYW5kbGVyOiAod3M6IFdlYlNvY2tldCwgbWVzc2FnZTogc3RyaW5nIHwgQXJyYXlCdWZmZXIpID0+IHZvaWQgfCBQcm9taXNlPHZvaWQ+LAogICAgKTogdm9pZDsKICAgIG9uV2ViU29ja2V0Q2xvc2UoCiAgICAgIGhhbmRsZXI6ICh3czogV2ViU29ja2V0LCBjb2RlOiBudW1iZXIsIHJlYXNvbjogc3RyaW5nKSA9PiB2b2lkIHwgUHJvbWlzZTx2b2lkPiwKICAgICk6IHZvaWQ7CiAgICBvbldlYlNvY2tldEVycm9yKAogICAgICBoYW5kbGVyOiAod3M6IFdlYlNvY2tldCkgPT4gdm9pZCB8IFByb21pc2U8dm9pZD4sCiAgICApOiB2b2lkOwogIH0KfQoKZXhwb3J0IHt9Owo=
+/**
+ * Durable Objects 的 WebSocket Hibernation API 类型补充。
+ *
+ * wrangler 生成的 worker-configuration.d.ts 里只有 acceptWebSocket/getWebSockets，
+ * 没有 onWebSocketMessage / onWebSocketClose / onWebSocketError 这三个 handler，
+ * 这里补上声明（运行时是官方支持的 API）。
+ */
+
+declare global {
+  interface DurableObjectState {
+    onWebSocketMessage(
+      handler: (ws: WebSocket, message: string | ArrayBuffer) => void | Promise<void>,
+    ): void;
+    onWebSocketClose(
+      handler: (ws: WebSocket, code: number, reason: string) => void | Promise<void>,
+    ): void;
+    onWebSocketError(
+      handler: (ws: WebSocket) => void | Promise<void>,
+    ): void;
+  }
+}
+
+export {};

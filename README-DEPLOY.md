@@ -1,1 +1,181 @@
-IyDlpKnkuZ0gwrcg5YWs572R6IGU5py66YOo572y5oyH5Y2X77yI5oi/6Ze056CB54mI77yJCgrnjrDlnKjnmoTmnrbmnoTmmK8qKuacjeWKoeWZqOadg+WogSoq77ya54mM5bGA5ZKMIEFJIOWFqOmDqOi3keWcqOacjeWKoeWZqOS4iu+8jOaJgOacieS6uu+8iOWMheaLrOW7uuaIv+mXtOeahOS6uu+8iemDveWPquaYr+a1j+iniOWZqOWuouaIt+err+OAggoKLSDkuIDkuKrmnI3liqHlkIzml7bmj5DkvpvpnZnmgIHpobXpnaLlkowgV2ViU29ja2V077yMKirkuI3pnIDopoHku7vkvZXkurrlvZPigJzkuLvmnLrigJ0qKgotIOS4gOS4quS6uueCueOAjOWIm+W7uuaIv+mXtOOAjeKGkiDlvpfliLAgNCDkvY3miL/pl7TnoIEg4oaSIOaci+WPi+i+k+WFpeaIv+mXtOeggeWKoOWFpQotIOaJi+acuua1j+iniOWZqOaJk+W8gOe9keWdgOWNs+WPr+eOqe+8jOS4jeeUqOijhSBBUEsKLSDmjonnur8v6ZSB5bGPL+WIt+aWsOWQju+8jOeUqOaIv+mXtOeggeWPr+S7peWbnuWIsOWOn+adpeeahOW6p+S9je+8m+W6p+S9jeS8muaaguaXtueUsSBBSSDmjqXnrqHvvIzniYzlsYDkuI3kvJrljaHkvY8KCiMjIOe6v+S4iuWcsOWdgAoKYGBgCmh0dHBzOi8vdGlhbmppdS5kdW9iaXJlbnhpb25nLmNjLmNkCmBgYAoK5oqK6L+Z5Liq572R5Z2A55u05o6l5Y+R57uZ5pyL5Y+L77yI5b6u5L+h6YeM54K55byA5Y2z5Y+v77yJ44CCCgo+IOS4uuS7gOS5iOS4jeeUqCBgKi53b3JrZXJzLmRldmDvvJrpgqPkuKrln5/lkI3lnKjlm73lhoXooqsgRE5TIOaxoeafk++8jOaJi+acuuaJk+S4jeW8gOOAggo+IOe7keWumuiHquW3seeahOWfn+WQjeWQjuino+aekOato+W4uO+8iENsb3VkZmxhcmUg55qEIElQIOaute+8ieOAggoKLS0tCgojIyAwLiDmnrbmnoQKCmBgYArmtY/op4jlmaggQSDilJAK5rWP6KeI5ZmoIEIg4pS84pSA4pSAd3Nz4pSA4pSAPiBDbG91ZGZsYXJlIFdvcmtlcgrmtY/op4jlmaggQyDilJggICAgICAgICAgICAg4pSc4pSAIOmdmeaAgemhtemdou+8iE5leHQg5a+85Ye655qEIG91dC/vvIkKICAgICAgICAgICAgICAgICAgICAgICDilJTilIAgRHVyYWJsZSBPYmplY3TvvIjlhajpg6jmiL/pl7QgKyDniYzlsYAgKyBBSe+8iQpgYGAKCi0gKipXb3JrZXIqKu+8iGB3b3JrZXIvc3JjL2luZGV4LnRzYO+8ie+8mumdmeaAgei1hOa6kOOAgWAvaGVhbHRoYOOAgWAvYXBpL3N0YXRzYOOAgVdlYlNvY2tldCDljYfnuqcKLSAqKkR1cmFibGUgT2JqZWN0KirvvIhgd29ya2VyL3NyYy9nYW1lLWRvLnRzYO+8ie+8muaJgOacieaIv+mXtOeahOeKtuaAgeOAgeWPkeeJjOOAgeeul+WIhuOAgUFJIOiuoeaXtuWZqAogIC0g55So5LiA5LiqIERPIOWunuS+i+aJv+i9veWFqOmDqOaIv+mXtO+8jOS/neivgeaJgOacieS6uueci+WIsOWQjOS4gOS4quaIv+mXtOeKtuaAge+8jOS4jeS8muWHuueOsOKAnOaIv+mXtOWIhuijguKAnQogIC0g5oi/6Ze054q25oCB5Lya5YaZ6L+bIERPIOWtmOWCqO+8jFdvcmtlciDph43lkK8v6YeN5paw6YOo572y5ZCO5oi/6Ze05LuN5ZyoCi0gKirop4TliJnlvJXmk44qKu+8muebtOaOpeWkjeeUqCBgc3JjL2xpYi9nYW1lLnRzYO+8jOWSjOacrOWcsCBOb2RlIOeJiOWujOWFqOWQjOS4gOS7veS7o+eggQoKLS0tCgojIyAxLiDmnKzlnLDpqozor4EKCk5vZGUg54mI77yI5LiN55SoIENsb3VkZmxhcmUg5Lmf6IO96LeR77yJ77yaCgpgYGBwb3dlcnNoZWxsCm5wbSBjaQpucG0gcnVuIGJ1aWxkCm5wbSBydW4gYnVpbGQ6Z2FtZSAgICAgICMg57yW6K+R6KeE5YiZ5byV5pOO5YiwIHNlcnZlci1kaXN0L2dhbWUuanMKbm9kZSBzZXJ2ZXItZ2FtZS5qcyAgICAgIyDpu5jorqQgODAwMCDnq6/lj6MKYGBgCgpXb3JrZXIg54mI77yI57q/5LiK55yf5q2j6LeR55qE77yJ77yaCgpgYGBwb3dlcnNoZWxsCm5wbSBydW4gYnVpbGQgICAgICAgICAgICMg6YeN5paw55Sf5oiQIG91dC/vvIjmlLnov4fliY3nq6/lkI7lv4XpobvmiafooYzvvIkKY2Qgd29ya2VyCm5wbSBpbnN0YWxsCm5weCB3cmFuZ2xlciBkZXYgICAgICAgICMg6buY6K6kIGh0dHA6Ly8xMjcuMC4wLjE6ODc4NwpgYGAKCuiHquWKqOWMlua1i+ivle+8mgoKYGBgcG93ZXJzaGVsbApub2RlIHRlc3Qtc2VydmVyLmpzICAgICAgIyDmiL/pl7Qv5p2D6ZmQL+iuoeWIhuWNj+iurua1i+ivlQpub2RlIHRlc3QtcmVjb25uZWN0LmpzICAgIyDmjonnur/ph43ov57mtYvor5UKbm9kZSBlMmUtcm9vbS5qcyAgICAgICAgICMg5rWP6KeI5ZmoIEUyRe+8iOW7uuaIv+KGkuWKoOWFpeKGkuW8gOWxgOKGkuWHuueJjOKGkuWIt+aWsOmHjei/nu+8iQpgYGAKCj4g56uv5Y+j5Y+v55So546v5aKD5Y+Y6YeP5pS577yaYCRlbnY6UE9SVD04MDgwOyBub2RlIHNlcnZlci1nYW1lLmpzYAoKLS0tCgojIyAyLiDpg6jnvbLliLAgQ2xvdWRmbGFyZe+8iOWFjei0ueOAgeS4jeeUqOS/oeeUqOWNoeOAgeawuOS5hee9keWdgO+8iQoKIyMjIDIuMSDliY3nva4KCi0g5LiA5LiqIENsb3VkZmxhcmUg6LSm5Y+377yI5YWN6LS56K6h5YiS5aSf55So77yM5LiN6ZyA6KaB5L+h55So5Y2h77yJCi0g5Z+f5ZCN5omY566h5ZyoIENsb3VkZmxhcmXvvIjov5nph4znlKjnmoTmmK8gYGR1b2JpcmVueGlvbmcuY2MuY2Rg77yJCi0g5a6J6KOFIHdyYW5nbGVyIOW5tueZu+W9le+8mgoKYGBgcG93ZXJzaGVsbApjZCB3b3JrZXIKbnBtIGluc3RhbGwKbnB4IHdyYW5nbGVyIGxvZ2luCmBgYAoKIyMjIDIuMiDpg6jnvbIKCmBgYHBvd2Vyc2hlbGwKY2Qgd29ya2VyCm5weCB3cmFuZ2xlciBkZXBsb3kKYGBgCgrovpPlh7rph4zkvJrmmL7npLrvvJoKCmBgYApEZXBsb3llZCB0aWFuaml1IHRyaWdnZXJzCiAgdGlhbmppdS5kdW9iaXJlbnhpb25nLmNjLmNkIChjdXN0b20gZG9tYWluKQpgYGAKCuiHquWumuS5ieWfn+WQjeWcqCBgd29ya2VyL3dyYW5nbGVyLnRvbWxgIOmHjOmFje+8mgoKYGBgdG9tbApbW3JvdXRlc11dCnBhdHRlcm4gPSAidGlhbmppdS5kdW9iaXJlbnhpb25nLmNjLmNkIgpjdXN0b21fZG9tYWluID0gdHJ1ZQpgYGAKCuivgeS5pueUsSBDbG91ZGZsYXJlIOiHquWKqOetvuWPke+8jOesrOS4gOasoemDqOe9suWQjuetieWHoOWNgeenkueUn+aViOOAggoKIyMjIDIuMyDpqozor4EKCmBgYHBvd2Vyc2hlbGwKY3VybCBodHRwczovL3RpYW5qaXUuZHVvYmlyZW54aW9uZy5jYy5jZC9oZWFsdGgKIyBvawpjdXJsIGh0dHBzOi8vdGlhbmppdS5kdW9iaXJlbnhpb25nLmNjLmNkL2FwaS9zdGF0cwojIHsicm9vbXMiOjAsInBsYXllcnMiOjB9CmBgYAoKIyMjIDIuNCDkuYvlkI7nmoTmm7TmlrAKCuaUueWujOS7o+eggeWQju+8mgoKYGBgcG93ZXJzaGVsbApucG0gcnVuIGJ1aWxkICAgICAgICAgICAjIOaUuei/h+WJjeerr+eahOivnQpjZCB3b3JrZXIgJiYgbnB4IHdyYW5nbGVyIGRlcGxveQpgYGAKCi0tLQoKIyMgMy4g5byA5aeL6IGU5py6CgoxLiDmr4/kuKrkurrnlKjmiYvmnLrmtY/op4jlmajmiZPlvIAgYGh0dHBzOi8vdGlhbmppdS5kdW9iaXJlbnhpb25nLmNjLmNkYAoyLiDovpPlhaXmmLXnp7AKMy4g5LiA5Liq5Lq654K544CM5Yib5bu65oi/6Ze044CN77yM5oqK6aG26YOo55qEICoqNCDkvY3miL/pl7TnoIEqKiDlj5Hnu5nmnIvlj4sKNC4g5pyL5Y+L6L6T5YWl5oi/6Ze056CB54K544CM5Yqg5YWl44CNCjUuIOaIv+S4u+eCueOAjOW8gOWni+a4uOaIj+OAje+8jOWbm+WutueUseecn+S6uiArIEFJIOiHquWKqOihpeS9jQoK5ZCM5LiA5Y+w5pyN5Yqh5Zmo5pSv5oyBKirlpJrkuKrmiL/pl7TlkIzml7blvIDmiZMqKu+8jOS4jeWQjOaci+WPi+e+pOS6kuS4jeW9seWTjeOAggoKLS0tCgojIyA0LiDpmZDliLbkuI7or7TmmI4KCi0g5pyN5Yqh5Zmo5p2D5aiB77ya5Ye654mM5qCh6aqM44CBQUkg5Ye654mM44CB5Y+R54mM44CB566X5YiG6YO95Zyo5pyN5Yqh5Zmo77yM5a6i5oi356uv5pS554q25oCB5peg5pWICi0gNCDkvY3miL/pl7TnoIHvvIzmnIDlpJrlkIzml7YgMTAwIOS4quaIv+mXtAotIOWPquacieaIv+S4u+iDveeCueOAjOW8gOWni+a4uOaIj+OAje+8m+aIv+S4u+mAgOWHuuWQju+8jOaIv+S4u+i6q+S7veiHquWKqOi9rOe7meaIv+mXtOmHjOWFtuS7luacieW6p+S9jeeahOS6ugotIOeOqeWutuaOiee6v+WQjuW6p+S9jeeri+WNs+eUsSBBSSDmjqXnrqHvvIzph43ov57lm57liLDljp/luqfkvY3kvJrmgaLlpI3nnJ/kurrmjqfliLYKLSDmsqHmnInotKblj7fns7vnu5/vvIznn6XpgZPnvZHlnYDnmoTkurrpg73og73liqDlhaXvvJvpgILlkIjmnIvlj4vkuYvpl7TnjqnvvIzkuI3opoHlj5HliLDlpKfmtYHph4/npL7ljLoKLSDlhY3otLnpop3luqbvvJpXb3JrZXJzIOavj+WkqSAxMCDkuIfor7fmsYLjgIFEdXJhYmxlIE9iamVjdHMg5q+P5aSpIDEwIOS4h+ivt+axgiArIDEzLDAwMCBHQi1zIOiuoeeul+aXtumXtO+8jOaci+WPi+WxgOWujOWFqOWkn+eUqAotIOaDs+aBouWkjee6r+WxgOWfn+e9keaooeW8j++8mui/kOihjCBgbnBtIHJ1biBzdGFydDpsYW5g77yIYHNlcnZlci5qc2DvvInvvIzmiZPlvIAgYGh0dHA6Ly/mnKzmnLpJUDozMDAwYAoKLS0tCgojIyA1LiDlhbbku5bpg6jnvbLmlrnlvI/vvIjlpIfnlKjvvIkKCuS7k+W6k+agueebruW9leeahCBgRG9ja2VyZmlsZWAg5LuN54S25Y+v55So77yM5Lu75L2V5pSv5oyBIERvY2tlciDnmoTlubPlj7Dpg73og73ot5EgYG5vZGUgc2VydmVyLWdhbWUuanNg77yM56uv5Y+jIGA4MDAwYO+8jOWBpeW6t+ajgOafpSBgL2hlYWx0aGDjgIIK5rOo5oSP77yaYG91dC9gIOW3sue7j+aPkOS6pOi/m+S7k+W6k++8jOmVnOWDj+mHjOS4jeWGjeaJp+ihjCBgbnBtIGNpYCAvIGBuZXh0IGJ1aWxkYOOAggoKLS0tCgojIyA2LiDluLjop4Hpl67popgKCioq5oi/6Ze056CB5o+Q56S64oCc5oi/6Ze05LiN5a2Y5Zyo5oiW5bey57uT5p2f4oCdKioKCi0g56Gu6K6k5oi/5Li75rKh5pyJ5YWz5o6J6aG16Z2i44CB5oi/6Ze056CB5rKh6L6T6ZSZCi0g56m65oi/6Ze05Y+q5L+d55WZIDIg5YiG6ZKf77yb5oi/5Li76YCA5Ye65aSq5LmF5ZCO5oi/6Ze05Lya6KKr5Zue5pS277yM6YeN5paw5Yib5bu65Y2z5Y+vCgoqKuWKoOWFpeWQjuS4gOebtOaYvuekuuKAnOetieW+heaIv+S4u+W8gOWni+a4uOaIj+KApuKAnSoqCgotIOWPquacieaIv+S4u+iDveW8gOWni++8jOetieW7uuaIv+eahOS6uueCueOAjOW8gOWni+a4uOaIj+OAjeWNs+WPrwotIOWmguaenOaIv+S4u+iHquW3seWIt+aWsOS6humhtemdou+8jOS7luS7juWkp+WOheeCueOAjOWbnuWIsOWImuaJjeeahOaIv+mXtOOAjeWbnuadpe+8jOaIv+S4u+i6q+S7veS8muaBouWkjQoKKirliLfmlrDlkI7mg7Plm57liLDniYzmoYwqKgoKLSDlpKfljoXph4zmnInjgIzlm57liLDliJrmiY3nmoTmiL/pl7QgWFhYWOOAjeaMiemSru+8jOeCueS4gOS4i+WNs+WPrwotIOWmguaenOaIv+mXtOW3sue7k+adn++8jOS8muaPkOekuuaIv+mXtOS4jeWtmOWcqO+8jOmHjeaWsOWIm+W7uuaIluWKoOWFpeaWsOaIv+mXtAoKKirmiYvmnLrmiZPkuI3lvIDnvZHlnYAqKgoKLSDor5UgYGh0dHBzOi8vdGlhbmppdS5kdW9iaXJlbnhpb25nLmNjLmNkYO+8iOS4jeaYryBgd29ya2Vycy5kZXZg77yM5ZCO6ICF5Zu95YaF6KKr5rGh5p+T77yJCi0g5o2i572R57uc77yI56e75YqoL+iBlOmAmi/nlLXkv6HmnInml7blt67liKvlvojlpKfvvIkK
+# 天九 · 公网联机部署指南（房间码版）
+
+现在的架构是**服务器权威**：牌局和 AI 全部跑在服务器上，所有人（包括建房间的人）都只是浏览器客户端。
+
+- 一个服务同时提供静态页面和 WebSocket，**不需要任何人当“主机”**
+- 一个人点「创建房间」→ 得到 4 位房间码 → 朋友输入房间码加入
+- 手机浏览器打开网址即可玩，不用装 APK
+- 掉线/锁屏/刷新后，用房间码可以回到原来的座位；座位会暂时由 AI 接管，牌局不会卡住
+
+## 线上地址
+
+```
+https://tianjiu.duobirenxiong.cc.cd
+```
+
+把这个网址直接发给朋友（微信里点开即可）。
+
+> 为什么不用 `*.workers.dev`：那个域名在国内被 DNS 污染，手机打不开。
+> 绑定自己的域名后解析正常（Cloudflare 的 IP 段）。
+
+---
+
+## 0. 架构
+
+```
+浏览器 A ┐
+浏览器 B ┼──wss──> Cloudflare Worker
+浏览器 C ┘             ├─ 静态页面（Next 导出的 out/）
+                       └─ Durable Object（全部房间 + 牌局 + AI）
+```
+
+- **Worker**（`worker/src/index.ts`）：静态资源、`/health`、`/api/stats`、WebSocket 升级
+- **Durable Object**（`worker/src/game-do.ts`）：所有房间的状态、发牌、算分、AI 计时器
+  - 用一个 DO 实例承载全部房间，保证所有人看到同一个房间状态，不会出现“房间分裂”
+  - 房间状态会写进 DO 存储，Worker 重启/重新部署后房间仍在
+- **规则引擎**：直接复用 `src/lib/game.ts`，和本地 Node 版完全同一份代码
+
+---
+
+## 1. 本地验证
+
+Node 版（不用 Cloudflare 也能跑）：
+
+```powershell
+npm ci
+npm run build
+npm run build:game      # 编译规则引擎到 server-dist/game.js
+node server-game.js     # 默认 8000 端口
+```
+
+Worker 版（线上真正跑的）：
+
+```powershell
+npm run build           # 重新生成 out/（改过前端后必须执行）
+cd worker
+npm install
+npx wrangler dev        # 默认 http://127.0.0.1:8787
+```
+
+自动化测试：
+
+```powershell
+node test-server.js      # 房间/权限/计分协议测试
+node test-reconnect.js   # 掉线重连测试
+node e2e-room.js         # 浏览器 E2E（建房→加入→开局→出牌→刷新重连）
+```
+
+> 端口可用环境变量改：`$env:PORT=8080; node server-game.js`
+
+---
+
+## 2. 部署到 Cloudflare（免费、不用信用卡、永久网址）
+
+### 2.1 前置
+
+- 一个 Cloudflare 账号（免费计划够用，不需要信用卡）
+- 域名托管在 Cloudflare（这里用的是 `duobirenxiong.cc.cd`）
+- 安装 wrangler 并登录：
+
+```powershell
+cd worker
+npm install
+npx wrangler login
+```
+
+### 2.2 部署
+
+```powershell
+cd worker
+npx wrangler deploy
+```
+
+输出里会显示：
+
+```
+Deployed tianjiu triggers
+  tianjiu.duobirenxiong.cc.cd (custom domain)
+```
+
+自定义域名在 `worker/wrangler.toml` 里配：
+
+```toml
+[[routes]]
+pattern = "tianjiu.duobirenxiong.cc.cd"
+custom_domain = true
+```
+
+证书由 Cloudflare 自动签发，第一次部署后等几十秒生效。
+
+### 2.3 验证
+
+```powershell
+curl https://tianjiu.duobirenxiong.cc.cd/health
+# ok
+curl https://tianjiu.duobirenxiong.cc.cd/api/stats
+# {"rooms":0,"players":0}
+```
+
+### 2.4 之后的更新
+
+改完代码后：
+
+```powershell
+npm run build           # 改过前端的话
+cd worker && npx wrangler deploy
+```
+
+---
+
+## 3. 开始联机
+
+1. 每个人用手机浏览器打开 `https://tianjiu.duobirenxiong.cc.cd`
+2. 输入昵称
+3. 一个人点「创建房间」，把顶部的 **4 位房间码** 发给朋友
+4. 朋友输入房间码点「加入」
+5. 房主点「开始游戏」，四家由真人 + AI 自动补位
+
+同一台服务器支持**多个房间同时开打**，不同朋友群互不影响。
+
+---
+
+## 4. 限制与说明
+
+- 服务器权威：出牌校验、AI 出牌、发牌、算分都在服务器，客户端改状态无效
+- 4 位房间码，最多同时 100 个房间
+- 只有房主能点「开始游戏」；房主退出后，房主身份自动转给房间里其他有座位的人
+- 玩家掉线后座位立即由 AI 接管，重连回到原座位会恢复真人控制
+- 没有账号系统，知道网址的人都能加入；适合朋友之间玩，不要发到大流量社区
+- 免费额度：Workers 每天 10 万请求、Durable Objects 每天 10 万请求 + 13,000 GB-s 计算时间，朋友局完全够用
+- 想恢复纯局域网模式：运行 `npm run start:lan`（`server.js`），打开 `http://本机IP:3000`
+
+---
+
+## 5. 其他部署方式（备用）
+
+仓库根目录的 `Dockerfile` 仍然可用，任何支持 Docker 的平台都能跑 `node server-game.js`，端口 `8000`，健康检查 `/health`。
+注意：`out/` 已经提交进仓库，镜像里不再执行 `npm ci` / `next build`。
+
+---
+
+## 6. 常见问题
+
+**房间码提示“房间不存在或已结束”**
+
+- 确认房主没有关掉页面、房间码没输错
+- 空房间只保留 2 分钟；房主退出太久后房间会被回收，重新创建即可
+
+**加入后一直显示“等待房主开始游戏…”**
+
+- 只有房主能开始，等建房的人点「开始游戏」即可
+- 如果房主自己刷新了页面，他从大厅点「回到刚才的房间」回来，房主身份会恢复
+
+**刷新后想回到牌桌**
+
+- 大厅里有「回到刚才的房间 XXXX」按钮，点一下即可
+- 如果房间已结束，会提示房间不存在，重新创建或加入新房间
+
+**手机打不开网址**
+
+- 试 `https://tianjiu.duobirenxiong.cc.cd`（不是 `workers.dev`，后者国内被污染）
+- 换网络（移动/联通/电信有时差别很大）

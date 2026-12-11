@@ -1,1 +1,12 @@
-bm9kZV9tb2R1bGVzLwoubmV4dC8KYW5kcm9pZC8KKi5hcGsKKi5sb2cKdHNjb25maWcudHNidWlsZGluZm8KLkRTX1N0b3JlCg==
+node_modules/
+.next/
+android/
+*.apk
+*.log
+tsconfig.tsbuildinfo
+.DS_Store
+# Cloudflare Workers 本地开发状态（含 Durable Object 状态库，不能提交）
+worker/.wrangler/
+worker/node_modules/
+# 临时调试脚本
+debug-rejoin.js

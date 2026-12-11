@@ -1,1 +1,45 @@
-LyoqCiAqIOWkqeS5nSDCtyBDbG91ZGZsYXJlIFdvcmtlciDlhaXlj6MKICoKICogLSDpnZnmgIHpobXpnaLvvJpOZXh0LmpzIOWvvOWHuueahCBvdXQv77yI6YCa6L+HIGFzc2V0cyDnu5HlrprvvIkKICogLSAvaGVhbHRo44CBL2FwaS9zdGF0cwogKiAtIC93c++8mldlYlNvY2tldCDljYfnuqfvvIzovazlj5Hnu5kgRHVyYWJsZSBPYmplY3TvvIjlhajpg6jmiL/pl7TnirbmgIHpg73lnKggRE8g6YeM77yJCiAqCiAqIOWQjOS4gOWfn+WQjeWQjOaXtuaPkOS+m+mhtemdouWSjCBXZWJTb2NrZXTvvIzliY3nq6/nlKjlkIzmupAgd3NzOi8vIOi/nuaOpeOAggogKi8KCmltcG9ydCB7IEdhbWVTZXJ2ZXIsIHR5cGUgRW52IH0gZnJvbSAnLi9nYW1lLWRvJzsKCmV4cG9ydCB0eXBlIHsgRW52IH07CgpleHBvcnQgZGVmYXVsdCB7CiAgYXN5bmMgZmV0Y2gocmVxdWVzdDogUmVxdWVzdCwgZW52OiBFbnYpOiBQcm9taXNlPFJlc3BvbnNlPiB7CiAgICBjb25zdCB1cmwgPSBuZXcgVVJMKHJlcXVlc3QudXJsKTsKCiAgICBpZiAodXJsLnBhdGhuYW1lID09PSAnL2hlYWx0aCcgfHwgdXJsLnBhdGhuYW1lID09PSAnL2hlYWx0aHonKSB7CiAgICAgIHJldHVybiBuZXcgUmVzcG9uc2UoJ29rJywgeyBoZWFkZXJzOiB7ICdDb250ZW50LVR5cGUnOiAndGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOCcgfSB9KTsKICAgIH0KCiAgICBpZiAodXJsLnBhdGhuYW1lID09PSAnL2FwaS9zdGF0cycpIHsKICAgICAgY29uc3Qgc3R1YiA9IGVudi5HQU1FX1NFUlZFUi5nZXQoZW52LkdBTUVfU0VSVkVSLmlkRnJvbU5hbWUoJ21haW4nKSk7CiAgICAgIHJldHVybiBzdHViLmZldGNoKG5ldyBSZXF1ZXN0KCdodHRwczovL2RvL2FwaS9zdGF0cycpKTsKICAgIH0KCiAgICAvLyBXZWJTb2NrZXTvvJrliY3nq6/ov54gL3dzCiAgICBpZiAodXJsLnBhdGhuYW1lID09PSAnL3dzJykgewogICAgICBjb25zdCBzdHViID0gZW52LkdBTUVfU0VSVkVSLmdldChlbnYuR0FNRV9TRVJWRVIuaWRGcm9tTmFtZSgnbWFpbicpKTsKICAgICAgcmV0dXJuIHN0dWIuZmV0Y2gocmVxdWVzdCk7CiAgICB9CgogICAgLy8g5YW85a6577ya5qC56Lev5b6E5bimIHVwZ3JhZGUg5aS05Lmf5b2TIFdlYlNvY2tldAogICAgaWYgKHJlcXVlc3QuaGVhZGVycy5nZXQoJ3VwZ3JhZGUnKSA9PT0gJ3dlYnNvY2tldCcpIHsKICAgICAgY29uc3Qgc3R1YiA9IGVudi5HQU1FX1NFUlZFUi5nZXQoZW52LkdBTUVfU0VSVkVSLmlkRnJvbU5hbWUoJ21haW4nKSk7CiAgICAgIHJldHVybiBzdHViLmZldGNoKHJlcXVlc3QpOwogICAgfQoKICAgIC8vIOWFtuWug+i3r+W+hOS6pOe7memdmeaAgei1hOa6kAogICAgcmV0dXJuIGVudi5BU1NFVFMuZmV0Y2gocmVxdWVzdCk7CiAgfSwKfSBzYXRpc2ZpZXMgRXhwb3J0ZWRIYW5kbGVyPEVudj47CgpleHBvcnQgeyBHYW1lU2VydmVyIH07Cg==
+/**
+ * 天九 · Cloudflare Worker 入口
+ *
+ * - 静态页面：Next.js 导出的 out/（通过 assets 绑定）
+ * - /health、/api/stats
+ * - /ws：WebSocket 升级，转发给 Durable Object（全部房间状态都在 DO 里）
+ *
+ * 同一域名同时提供页面和 WebSocket，前端用同源 wss:// 连接。
+ */
+
+import { GameServer, type Env } from './game-do';
+
+export type { Env };
+
+export default {
+  async fetch(request: Request, env: Env): Promise<Response> {
+    const url = new URL(request.url);
+
+    if (url.pathname === '/health' || url.pathname === '/healthz') {
+      return new Response('ok', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+    }
+
+    if (url.pathname === '/api/stats') {
+      const stub = env.GAME_SERVER.get(env.GAME_SERVER.idFromName('main'));
+      return stub.fetch(new Request('https://do/api/stats'));
+    }
+
+    // WebSocket：前端连 /ws
+    if (url.pathname === '/ws') {
+      const stub = env.GAME_SERVER.get(env.GAME_SERVER.idFromName('main'));
+      return stub.fetch(request);
+    }
+
+    // 兼容：根路径带 upgrade 头也当 WebSocket
+    if (request.headers.get('upgrade') === 'websocket') {
+      const stub = env.GAME_SERVER.get(env.GAME_SERVER.idFromName('main'));
+      return stub.fetch(request);
+    }
+
+    // 其它路径交给静态资源
+    return env.ASSETS.fetch(request);
+  },
+} satisfies ExportedHandler<Env>;
+
+export { GameServer };
