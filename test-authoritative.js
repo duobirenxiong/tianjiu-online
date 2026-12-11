@@ -6,9 +6,13 @@ const WebSocket = require('ws');
 
 const URL = process.env.URL || 'ws://127.0.0.1:8046/ws';
 
+// 走代理访问公网时需要显式指定 agent（ws 不会自动读 HTTPS_PROXY）
+const PROXY = process.env.HTTPS_PROXY || process.env.HTTP_PROXY || '';
+const wsOpts = PROXY ? { agent: new (require('https-proxy-agent').HttpsProxyAgent)(PROXY) } : {};
+
 function connect(name) {
   const msgs = [];
-  const ws = new WebSocket(URL);
+  const ws = new WebSocket(URL, wsOpts);
   ws.on('message', (raw) => { try { msgs.push(JSON.parse(raw.toString())); } catch {} });
   return new Promise((resolve, reject) => {
     ws.on('open', () => resolve({ ws, msgs, name }));
