@@ -71,8 +71,11 @@ async function drive(page, label, stopWhen) {
 }
 
 (async () => {
+  // 走代理访问公网时给 Chromium 配代理（国内直连 Cloudflare 不通）
+  const proxyUrl = process.env.HTTPS_PROXY || process.env.HTTP_PROXY || '';
   const browser = await chromium.launch({
     executablePath: process.env.LOCALAPPDATA + '\\ms-playwright\\chromium-1255\\chrome-win64\\chrome.exe',
+    ...(proxyUrl ? { proxy: { server: proxyUrl } } : {}),
   });
 
   const host = await newPlayer(browser, '房主阿明');
