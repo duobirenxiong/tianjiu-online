@@ -1,12 +1,1 @@
-{
-  "name": "tianjiu-lan-server",
-  "version": "2.13",
-  "description": "天九 LAN Server - Windows局域网测试版",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "ws": "^8.18.0"
-  }
-}
+ewogICJuYW1lIjogInRpYW5qaXUtbGFuLXNlcnZlciIsCiAgInZlcnNpb24iOiAiMi4xMyIsCiAgImRlc2NyaXB0aW9uIjogIuWkqeS5nSBMQU4gU2VydmVyIC0gV2luZG93c+WxgOWfn+e9kea1i+ivleeJiCIsCiAgIm1haW4iOiAic2VydmVyLmpzIiwKICAic2NyaXB0cyI6IHsKICAgICJzdGFydCI6ICJub2RlIHNlcnZlci5qcyIKICB9LAogICJkZXBlbmRlbmNpZXMiOiB7CiAgICAid3MiOiAiXjguMTguMCIKICB9Cn0K

@@ -1,8 +1,1 @@
-services:
-  - type: web
-    name: tianjiu-online
-    runtime: docker
-    plan: free
-    region: singapore
-    healthCheckPath: /health
-    autoDeploy: true
+c2VydmljZXM6CiAgLSB0eXBlOiB3ZWIKICAgIG5hbWU6IHRpYW5qaXUtb25saW5lCiAgICBydW50aW1lOiBkb2NrZXIKICAgIHBsYW46IGZyZWUKICAgIHJlZ2lvbjogc2luZ2Fwb3JlCiAgICBoZWFsdGhDaGVja1BhdGg6IC9oZWFsdGgKICAgIGF1dG9EZXBsb3k6IHRydWUK

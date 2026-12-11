@@ -1,17 +1,1 @@
-import type { CapacitorConfig } from '@capacitor/cli';
-
-const config: CapacitorConfig = {
-  appId: 'com.tianjiu.poker213',
-  appName: '天九2.21',
-  webDir: 'out',
-  server: {
-    androidScheme: 'http',  // WebView用http加载，避免混合内容拦截LAN的HTTP请求
-  },
-  plugins: {
-    CapacitorHttp: {
-      enabled: true,  // fetch走原生HTTP栈，绕过WebView限制
-    },
-  },
-};
-
-export default config;
+aW1wb3J0IHR5cGUgeyBDYXBhY2l0b3JDb25maWcgfSBmcm9tICdAY2FwYWNpdG9yL2NsaSc7Cgpjb25zdCBjb25maWc6IENhcGFjaXRvckNvbmZpZyA9IHsKICBhcHBJZDogJ2NvbS50aWFuaml1LnBva2VyMjEzJywKICBhcHBOYW1lOiAn5aSp5LmdMi4yMScsCiAgd2ViRGlyOiAnb3V0JywKICBzZXJ2ZXI6IHsKICAgIGFuZHJvaWRTY2hlbWU6ICdodHRwJywgIC8vIFdlYlZpZXfnlKhodHRw5Yqg6L2977yM6YG/5YWN5re35ZCI5YaF5a655oum5oiqTEFO55qESFRUUOivt+axggogIH0sCiAgcGx1Z2luczogewogICAgQ2FwYWNpdG9ySHR0cDogewogICAgICBlbmFibGVkOiB0cnVlLCAgLy8gZmV0Y2jotbDljp/nlJ9IVFRQ5qCI77yM57uV6L+HV2ViVmlld+mZkOWItgogICAgfSwKICB9LAp9OwoKZXhwb3J0IGRlZmF1bHQgY29uZmlnOwo=
