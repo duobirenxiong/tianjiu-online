@@ -35,6 +35,21 @@ https://tianjiu.duobirenxiong.cc.cd
   - 房间状态会写进 DO 存储，Worker 重启/重新部署后房间仍在
 - **规则引擎**：直接复用 `src/lib/game.ts`，和本地 Node 版完全同一份代码
 
+### 出牌/垫牌由服务器裁决
+
+客户端只负责表达**意图**（点「出牌」= 想出牌，点「垫牌」= 想垫牌），
+**能不能压过上一手**完全由服务器判定并广播权威状态。
+
+- 压得住 → 服务器执行出牌，广播牌面
+- 压不住 → 服务器直接改判为垫牌并广播，同时给该玩家一条提示
+  （`无法压过当前最大牌，已自动垫牌`）
+- 领出牌型非法 → 服务器报错让玩家重选，状态不变
+
+这样做的原因：客户端的 `currentBestPlay` / 链条状态可能比服务器旧一帧，
+如果客户端自己先判"压不住"就画成垫牌，服务器随后广播能压的权威状态，
+就会出现「牌先背面朝上、又突然翻过来」的闪烁。改为服务器单点裁决后，
+客户端永远只显示服务器给出的那一个结论。
+
 ---
 
 ## 1. 本地验证
@@ -60,12 +75,17 @@ npx wrangler dev        # 默认 http://127.0.0.1:8787
 自动化测试：
 
 ```powershell
-node test-server.js      # 房间/权限/计分协议测试
-node test-reconnect.js   # 掉线重连测试
-node e2e-room.js         # 浏览器 E2E（建房→加入→开局→出牌→刷新重连）
+node test-server.js        # 房间/权限/计分协议测试
+node test-reconnect.js     # 掉线重连测试
+node test-authoritative.js # 服务器权威裁决测试（压不住必须由服务器改判垫牌）
+node e2e-room.js           # 浏览器 E2E（建房→加入→开局→出牌→刷新重连）
+node probe-online.js       # 线上服务器行为探测（需配 URL 环境变量）
 ```
 
 > 端口可用环境变量改：`$env:PORT=8080; node server-game.js`
+>
+> 测试公网时需要走代理（国内直连 Cloudflare 不通）：
+> `$env:URL='wss://tianjiu.duobirenxiong.cc.cd/ws'; $env:HTTPS_PROXY='http://127.0.0.1:7890'; node test-server.js`
 
 ---
 
